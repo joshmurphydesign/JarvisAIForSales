@@ -59,18 +59,26 @@ Keep the old URLs working with **301 redirects** (Wix SEO → URL Redirect Manag
 - Image alt text on every gallery photo, such as "Roof before and after moss removal in Spokane Valley".
 - Over time, add a short blog post per month (Wix Blog) on seasonal topics: when to treat moss in Spokane, how to protect a deck before winter, and so on.
 
-## 5. What we need from the owner
+## 5. Photos and logo
 
-1. Logo files (original artwork for the Moss Boss logo).
+- **Logo:** the only copy on the current site is a small 204×100 PNG (`assets/photos/logo-original.png`). Ask for the original artwork or a high-resolution version, and an SVG if possible.
+- **The four half-cleaned roof and trim photos** (split from a collage on the current home page) look like real Moss Boss jobs. They're the most convincing images on the site; use them prominently.
+- **Most other photos look like stock photography**, likely supplied and licensed through the current website provider. Confirm the license carries over before reusing them on Wix; otherwise replace them with Wix's free media library images or, better, the crew's own job photos.
+- Upload originals to Wix Media; Wix serves optimized WebP automatically. Add alt text to every image.
+
+## 6. What we need from the owner
+
+1. Logo files (original artwork for the Moss Boss logo; the web copy is too small for print or large screens).
 2. 15–30 real before/after job photos (phone photos are fine).
 3. The family/crew story for the About page, plus a team photo.
 4. Google Business Profile access, and the Google and Yelp review links.
 5. Confirm services, add-ons (gutters, windows, decks) and service towns.
 6. Who should get quote notifications, by text and by email.
 
-## 6. Launch checklist
+## 7. Launch checklist
 
-- [ ] Real photos replace illustrations
+- [ ] Photo licenses confirmed, or stock photos replaced with the crew's own job photos
+- [ ] High-resolution logo in place
 - [ ] Forms connected to email/text and tested on a phone
 - [ ] 301 redirects from old URLs
 - [ ] Remove the "concept redesign" banner and turn indexing back on

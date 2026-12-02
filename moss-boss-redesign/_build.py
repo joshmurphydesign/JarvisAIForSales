@@ -127,7 +127,7 @@ def header(m):
 <div class="concept">Concept redesign by Shamrock Media for The Moss Boss LLC. This is not the live website.</div>
 <header class="hdr">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="The Moss Boss, home">{LOGO}<span><b>The Moss <span>Boss</span></b><small>Spokane Valley, WA</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/photos/logo-original.png" alt="The Moss Boss LLC, home" width="106" height="52"></a>
     <nav class="nav" id="nav" aria-label="Main">
       <ul class="menu">{items}</ul>
       <a class="btn btn-lime mobile-only" href="quote.html">Get a free quote</a>
@@ -143,14 +143,14 @@ FOOTER = f'''<footer class="ftr">
   <div class="wrap">
     <div class="ftr-grid">
       <div>
-        <a class="brand" href="index.html">{LOGO}<span><b>The Moss <span>Boss</span></b><small>Family owned · Spokane Valley</small></span></a>
+        <a class="brand" href="index.html"><img src="assets/photos/logo-original.png" alt="The Moss Boss LLC" width="122" height="60"></a>
         <p>Roof moss removal, house washing and pressure washing for homes and businesses across Spokane County and Kootenai County.</p>
       </div>
       <div><h4>Services</h4><ul><li><a href="moss-removal.html">Roof moss removal</a></li><li><a href="house-washing.html">House washing</a></li><li><a href="pressure-washing.html">Pressure washing</a></li><li><a href="quote.html">Free quote</a></li></ul></div>
       <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="gallery.html">Before &amp; after</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="quote.html#contact">Contact</a></li></ul></div>
       <div><h4>Get in touch</h4><ul><li><a href="tel:{TEL}">{PHONE}</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li>Mon–Sat, 8 a.m.–5 p.m.</li><li>Closed Sunday</li></ul></div>
     </div>
-    <div class="ftr-bottom"><span>© <span data-year>2026</span> The Moss Boss LLC · Spokane Valley, WA 99212</span><span>Concept redesign · illustrations stand in for real job photos</span></div>
+    <div class="ftr-bottom"><span>© <span data-year>2026</span> The Moss Boss LLC · Spokane Valley, WA 99212</span><span>Concept redesign · photos and logo from the current Moss Boss website</span></div>
   </div>
 </footer>
 <div class="mbar"><a class="btn btn-line" style="color:#fff" href="tel:{TEL}">{ICON_PHONE} Call</a><a class="btn btn-lime" href="quote.html">Free quote</a></div>
@@ -191,6 +191,7 @@ def main():
         env = {"PHONE": PHONE, "TEL": TEL, "EMAIL": EMAIL, "SITE": SITE}
         body = re.sub(r"\{\{(PHONE|TEL|EMAIL|SITE)\}\}", lambda x: env[x.group(1)], body)
         body = re.sub(r"\{\{BA:(\w+):(\d+)(?::(\d+))?\}\}", lambda x: ba(x.group(1), int(x.group(2)), int(x.group(3) or 50)), body)
+        body = re.sub(r"\{\{IMG:([\w-]+):([^}]*)\}\}", lambda x: f'<img src="assets/photos/{x.group(1)}.webp" alt="{x.group(2)}" loading="lazy" decoding="async">', body)
         body = re.sub(r"\{\{ART:(\w+):(clean|dirty):(\d+)\}\}", lambda x: ART[x.group(1)](x.group(2) == "clean", int(x.group(3))), body)
         # optional structured data hooks
         extra = [BUSINESS]

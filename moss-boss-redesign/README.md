@@ -2,7 +2,7 @@
 
 A from-scratch redesign of [spokanepowerwashing.com](https://spokanepowerwashing.com) (The Moss Boss LLC, Spokane Valley, WA), made by Shamrock Media as a sales mockup. It is **not** the business's live site: every page carries a "concept redesign" banner and is set to `noindex`.
 
-Business facts (services, phone, email, hours, service area, reviews) come from the current public site. The copy is rewritten, the design is new, and illustrations stand in for real job photos.
+Content comes from the current public site: the logo, photos, services, phone, email, hours, service area, reviews, and the site's own wording for its promises, About blurb and "Customized solutions / Honest recommendations / Quality you can see" section. The rest of the copy is new, and so is the design. Photos are resized and compressed in `assets/photos/`; the four half-cleaned roof and trim shots are split out of a collage on the current home page.
 
 ## Pages
 
@@ -10,7 +10,7 @@ Business facts (services, phone, email, hours, service area, reviews) come from 
 
 ## Highlights
 
-- Drag-to-compare **before/after sliders** (roof, siding, driveway, deck)
+- Their own **before/after proof photos** in the hero, on the service pages and in a filterable gallery
 - **60-second roof check:** tick the signs of moss to get an urgency rating
 - **Quote builder:** service picker, property details, photo upload with previews and a live summary
 - Live **"open now"** status from business hours (Pacific time)
