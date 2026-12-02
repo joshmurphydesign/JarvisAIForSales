@@ -1,0 +1,83 @@
+<!--meta {"title": "Free Quote | Moss Removal & Washing in Spokane | Moss Boss", "desc": "Request a free quote for roof moss removal, house washing or pressure washing in Spokane Valley and Spokane. Send a photo and get a clear price. Call (509) 262-5172.", "active": "quote", "crumb": "Free Quote"} -->
+<section class="phero">
+  <div class="wrap" style="grid-template-columns:1fr">
+    <div>
+      <p class="crumbs"><a href="index.html">Home</a> / Free quote</p>
+      <p class="kicker">Free quote · no obligation</p>
+      <h1>Get your free quote.</h1>
+      <p class="lead">Two minutes, a couple of photos, and we'll get back to you with a clear price.</p>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap quote-wrap">
+    <form class="qform" data-quote novalidate>
+      <div data-fields>
+        <fieldset class="qstep">
+          <legend><span>1</span> What needs cleaning?</legend>
+          <div class="tiles">
+            <label><input type="checkbox" name="services" value="Roof moss removal"><span>Roof moss removal<small>Moss, needles, debris</small></span></label>
+            <label><input type="checkbox" name="services" value="House washing"><span>House washing<small>Siding, trim, soffits</small></span></label>
+            <label><input type="checkbox" name="services" value="Pressure washing"><span>Driveway &amp; concrete<small>Driveways, walks, patios</small></span></label>
+            <label><input type="checkbox" name="services" value="Deck or fence"><span>Deck or fence<small>Wood or composite</small></span></label>
+            <label><input type="checkbox" name="services" value="Gutters"><span>Gutter clean-out<small>Add-on</small></span></label>
+            <label><input type="checkbox" name="services" value="Windows"><span>Exterior windows<small>Add-on</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="qstep">
+          <legend><span>2</span> About the property</legend>
+          <div class="two">
+            <div class="fld"><label for="q-stories">Stories</label><select id="q-stories" name="stories"><option value="">Choose…</option><option>Single story</option><option>Two story</option><option>Three or more</option><option>Commercial building</option></select></div>
+            <div class="fld"><label for="q-roof">Roof type</label><select id="q-roof" name="roof"><option value="">Choose…</option><option>Asphalt shingle</option><option>Metal</option><option>Cedar shake</option><option>Tile</option><option>Not sure</option></select></div>
+          </div>
+          <div class="fld"><label for="q-city">City</label><select id="q-city" name="city"><option value="">Choose…</option><option>Spokane Valley</option><option>Spokane</option><option>Newman Lake</option><option>Other Spokane County</option><option>Kootenai County, ID</option></select></div>
+          <span class="fld"><span style="font-weight:600;font-size:.92rem">Photos (optional, but they speed up your quote)</span></span>
+          <label class="drop" for="q-photos" style="position:relative"><input id="q-photos" name="photos" type="file" accept="image/*" multiple>📷 Tap to add photos of the roof, siding or concrete</label>
+          <div class="thumbs"></div>
+        </fieldset>
+        <fieldset class="qstep" style="margin-bottom:1rem">
+          <legend><span>3</span> How do we reach you?</legend>
+          <div class="two">
+            <div class="fld"><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name"></div>
+            <div class="fld"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(509) 555-0100"></div>
+          </div>
+          <div class="two">
+            <div class="fld"><label for="q-email">Email (optional)</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+            <div class="fld"><label for="q-contact">Preferred contact</label><select id="q-contact" name="contact"><option>Call me</option><option>Text me</option><option>Email me</option></select></div>
+          </div>
+          <div class="fld"><label for="q-notes">Anything else? (optional)</label><textarea id="q-notes" name="notes" placeholder="Gate code, dog in the yard, best days for you…"></textarea></div>
+        </fieldset>
+        <p class="err" data-err role="alert"></p>
+        <button class="btn btn-lime" type="submit" style="width:100%">Send my quote request</button>
+      </div>
+      <div class="thanks" data-thanks hidden tabindex="-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>
+        <h2>Got it, thanks!</h2>
+        <p>We'll get back to you with your quote, usually within one business day. Need us sooner? Call {{PHONE}}.</p>
+        <p class="note">Concept demo: this form isn't connected. In Wix it's a Wix Form that emails the crew, texts the owner and adds the lead to Wix CRM.</p>
+      </div>
+    </form>
+    <div>
+      <aside class="summary" data-summary aria-live="polite">
+        <h3>Your request</h3>
+        <dl>
+          <div><dt>Services</dt><dd data-s-services>Nothing yet</dd></div>
+          <div><dt>Property</dt><dd data-s-home>—</dd></div>
+          <div><dt>Location</dt><dd data-s-where>—</dd></div>
+          <div><dt>Photos</dt><dd data-s-photos>None yet</dd></div>
+        </dl>
+        <p class="muted">Every quote is free and comes with our satisfaction guarantee.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+<section id="contact" class="white">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Contact</p><h2>Rather talk to a person?</h2></div>
+    <div class="info">
+      <div><span class="status" data-status>Office hours</span><h3>Call or text</h3><p style="font:800 1.6rem/1 var(--display)"><a href="tel:{{TEL}}" style="color:var(--ink);text-decoration:none">{{PHONE}}</a></p><p style="color:var(--slate)">Email <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p></div>
+      <div><h3>Hours</h3><table class="hours"><tbody><tr data-day="1"><td>Monday</td><td>8 a.m.–5 p.m.</td></tr><tr data-day="2"><td>Tuesday</td><td>8 a.m.–5 p.m.</td></tr><tr data-day="3"><td>Wednesday</td><td>8 a.m.–5 p.m.</td></tr><tr data-day="4"><td>Thursday</td><td>8 a.m.–5 p.m.</td></tr><tr data-day="5"><td>Friday</td><td>8 a.m.–5 p.m.</td></tr><tr data-day="6"><td>Saturday</td><td>8 a.m.–5 p.m.</td></tr><tr data-day="0"><td>Sunday</td><td>Closed</td></tr></tbody></table></div>
+      <div><h3>Service area</h3><p style="color:var(--slate)">Based in Spokane Valley, WA 99212. Serving Spokane, Spokane County, Newman Lake, Kootenai County and surrounding areas.</p></div>
+    </div>
+  </div>
+</section>
