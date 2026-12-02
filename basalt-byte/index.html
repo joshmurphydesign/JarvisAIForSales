@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basalt &amp; Byte</title>
+<meta name="description" content="Websites, local SEO, recruiting pages and AI quote assistants for contractors, mining services, logging, trucking and trade businesses across the Inland Northwest. Based in Coeur d'Alene, Idaho.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.basaltandbyte.example/">
+<meta name="theme-color" content="#121417">
+<meta name="geo.region" content="US-ID">
+<meta name="geo.placename" content="Coeur d'Alene">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Basalt &amp; Byte">
+<meta property="og:title" content="Basalt &amp; Byte | Marketing for Northwest Contractors &amp; Trades">
+<meta property="og:description" content="Websites, local SEO, recruiting and AI quote assistants for the businesses that build, dig, haul and mine the Inland Northwest.">
+<meta property="og:url" content="https://www.basaltandbyte.example/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121417'/%3E%3Cpath d='M6 24 13 8h6l7 16z' fill='%23ff7a1a'/%3E%3Cpath d='M11 24l5-11 5 11z' fill='%23121417'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: dark basalt bands with one concrete-light band; blueprint grid behind the hero; one safety-orange accent. */
+:root {
+  --basalt: #121417;
+  --basalt-2: #1a1e22;
+  --steel: #262c32;
+  --line: rgba(233, 228, 218, .12);
+  --text: #ebe6dc;
+  --muted: #a3aab0;
+  --hivis: #ff7a1a;
+  --hivis-ink: #1a0d02;
+  --caution: #f5c518;
+  --concrete: #e4dfd3;
+  --concrete-ink: #16191c;
+  --concrete-muted: #5a5f63;
+  --ok: #5fd08a;
+  --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --body: "Barlow", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --wrap: 1180px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--basalt); color: var(--text); font: 400 1.0625rem/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+img, svg { max-width: 100%; display: block; }
+a { color: var(--hivis); }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; text-transform: uppercase; line-height: .95; letter-spacing: .005em; margin: 0 0 .5em; text-wrap: balance; }
+h1 { font-size: clamp(3rem, 8.5vw, 6.6rem); }
+h2 { font-size: clamp(2.3rem, 5.5vw, 4rem); }
+h3 { font-size: 1.65rem; line-height: 1; }
+p { margin: 0 0 1em; }
+.wrap { width: 100%; max-width: calc(var(--wrap) + 32px); margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.tag { font: 500 .78rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--hivis); display: flex; gap: .6rem; align-items: center; margin-bottom: 1.1rem; }
+.tag::before { content: ""; width: 14px; height: 14px; background: repeating-linear-gradient(-45deg, var(--caution) 0 4px, var(--basalt) 4px 8px); flex: none; }
+.lead { font-size: clamp(1.1rem, 1.7vw, 1.3rem); color: var(--muted); max-width: 60ch; }
+:focus-visible { outline: 3px solid var(--caution); outline-offset: 3px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .95rem 1.5rem; border: 2px solid var(--hivis); background: var(--hivis); color: var(--hivis-ink); font: 700 1rem/1 var(--body); text-transform: uppercase; letter-spacing: .04em; text-decoration: none; cursor: pointer; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px)); transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); background: #ff8d3a; }
+.btn.ghost { background: transparent; color: var(--text); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--text); background: transparent; }
+
+/* Header */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--basalt); }
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: rgba(18, 20, 23, .9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 1.5rem; height: 68px; }
+.logo { display: flex; align-items: center; gap: .6rem; color: var(--text); text-decoration: none; margin-right: auto; font: 900 1.55rem/1 var(--display); text-transform: uppercase; letter-spacing: .02em; }
+.logo svg { width: 34px; height: 34px; }
+.logo b { color: var(--hivis); }
+.nav { display: flex; gap: 1.4rem; }
+.nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: .95rem; }
+.nav a:hover { color: var(--text); }
+.top .btn { padding: .7rem 1.1rem; font-size: .85rem; }
+@media (max-width: 860px) { .nav { display: none; } }
+@media (max-width: 420px) { .top .btn { display: none; } }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+.hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 48px 48px; mask-image: radial-gradient(ellipse at 70% 40%, #000 20%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse at 70% 40%, #000 20%, transparent 75%); opacity: .55; }
+.hero .ridge { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 160px; opacity: .9; }
+.hero .wrap { position: relative; display: grid; grid-template-columns: 1.25fr .9fr; gap: 3rem; align-items: center; padding-block: clamp(3rem, 8vw, 6rem) clamp(5rem, 10vw, 8rem); }
+.hero h1 span { color: var(--hivis); }
+.hero .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.proof { display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; margin-top: 2.5rem; font-size: .92rem; color: var(--muted); }
+.proof b { display: block; font: 800 2rem/1 var(--display); color: var(--text); }
+@media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; } }
+
+/* Phone with incoming leads */
+.phone { width: min(100%, 330px); margin-inline: auto; background: #0b0c0e; border: 10px solid #2b3036; border-radius: 38px; padding: 1.2rem .9rem 1.4rem; box-shadow: 0 40px 80px -30px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.05); position: relative; }
+.phone::before { content: ""; display: block; width: 90px; height: 22px; background: #2b3036; border-radius: 0 0 14px 14px; margin: -1.2rem auto 1rem; }
+.phone .clock { text-align: center; font: 800 3.2rem/1 var(--display); }
+.phone .date { text-align: center; color: var(--muted); font-size: .85rem; margin-bottom: 1.2rem; }
+.feed { display: grid; gap: .6rem; min-height: 330px; align-content: start; }
+.note { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.06); border-radius: 16px; padding: .75rem .85rem; font-size: .86rem; line-height: 1.35; animation: drop .55s cubic-bezier(.2,.8,.2,1); }
+.note .who { display: flex; justify-content: space-between; font: 500 .7rem/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: .35rem; }
+.note .who i { font-style: normal; color: var(--hivis); }
+.note strong { color: var(--text); }
+@keyframes drop { from { opacity: 0; transform: translateY(-14px) scale(.97); } to { opacity: 1; transform: none; } }
+
+/* Ticker */
+.ticker { background: var(--hivis); color: var(--hivis-ink); overflow: hidden; padding: .85rem 0; }
+.ticker div { display: flex; gap: 2.5rem; width: max-content; animation: slide 40s linear infinite; font: 900 1.45rem/1 var(--display); text-transform: uppercase; letter-spacing: .03em; }
+.ticker span::after { content: "/"; margin-left: 2.5rem; opacity: .45; }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+section { padding-block: clamp(4rem, 9vw, 7rem); }
+.head { max-width: 760px; margin-bottom: 3rem; }
+
+/* Services */
+.services { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.svc { padding: 2rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); position: relative; transition: background .25s; min-width: 0; }
+.svc:hover { background: var(--basalt-2); }
+.svc .ico { width: 44px; height: 44px; color: var(--hivis); margin-bottom: 1.2rem; }
+.svc p { color: var(--muted); font-size: .98rem; margin: 0; }
+.svc .code { position: absolute; top: 1.3rem; right: 1.4rem; font: 500 .72rem var(--mono); color: var(--muted); opacity: .7; }
+@media (max-width: 900px) { .services { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .services { grid-template-columns: 1fr; } }
+
+/* Light band */
+.light { background: var(--concrete); color: var(--concrete-ink); }
+.light .lead { color: var(--concrete-muted); }
+.light .tag::before { background: repeating-linear-gradient(-45deg, var(--concrete-ink) 0 4px, var(--caution) 4px 8px); }
+.light .tag { color: #b84c00; }
+
+/* Before / after */
+.ba { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border: 3px solid var(--concrete-ink); overflow: hidden; background: #fff; user-select: none; }
+@media (max-width: 700px) { .ba { aspect-ratio: 4 / 5; } }
+.ba .pane { position: absolute; inset: 0; }
+.ba .after { clip-path: inset(0 calc(100% - var(--split, 55%)) 0 0); }
+.ba .handle { position: absolute; top: 0; bottom: 0; left: var(--split, 55%); width: 4px; margin-left: -2px; background: var(--hivis); pointer-events: none; }
+.ba .handle::after { content: "◀ ▶"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: var(--hivis); color: var(--hivis-ink); font: 700 .8rem/1 var(--body); padding: .6rem .5rem; white-space: nowrap; }
+.ba input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.ba-labels { display: flex; justify-content: space-between; font: 500 .78rem var(--mono); text-transform: uppercase; letter-spacing: .08em; margin-top: .8rem; color: var(--concrete-muted); }
+/* the "before" site */
+.old { background: #c0c8d8 repeating-linear-gradient(45deg, #b8c0d0 0 10px, #c4ccdc 10px 20px); font-family: "Times New Roman", serif; color: #000080; text-align: right; padding: 4% 4% 4% 58%; height: 100%; display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 3%; }
+.old .banner { font-size: clamp(.9rem, 2.4vw, 1.9rem); font-weight: bold; color: #b00; text-shadow: 2px 2px #ff0; }
+.old .marq { background: #ff0; color: #000; width: 100%; font-size: clamp(.6rem, 1.4vw, .95rem); padding: .3em; overflow: hidden; white-space: nowrap; }
+.old .uc { display: flex; gap: .6em; align-items: center; font-size: clamp(.6rem, 1.4vw, 1rem); background: #fff; border: 2px outset #999; padding: .5em 1em; }
+.old .uc i { display: inline-block; width: 2.2em; height: 1.4em; background: repeating-linear-gradient(-45deg, #000 0 5px, #ff0 5px 10px); }
+.old .links { font-size: clamp(.6rem, 1.4vw, 1rem); text-decoration: underline; color: #00e; }
+.old .count { font-family: monospace; background: #000; color: #0f0; padding: .2em .5em; font-size: clamp(.6rem, 1.3vw, .9rem); }
+.old .tiny { font-size: clamp(.5rem, 1.1vw, .75rem); color: #333; }
+/* the "after" site */
+.new { height: 100%; background: linear-gradient(180deg, rgba(14,16,18,.2), rgba(14,16,18,.92)), linear-gradient(160deg, #3a4a52, #1b2227 60%); color: #fff; padding: 4% 6%; display: flex; flex-direction: column; font-family: var(--body); position: relative; overflow: hidden; }
+.new .bar { display: flex; justify-content: space-between; align-items: center; font: 800 clamp(.7rem, 1.6vw, 1.1rem)/1 var(--display); text-transform: uppercase; }
+.new .bar em { font-style: normal; background: var(--caution); color: #000; padding: .4em .7em; font-family: var(--body); font-weight: 700; font-size: .8em; }
+.new h4 { font: 900 clamp(1.4rem, 5vw, 3.6rem)/.92 var(--display); text-transform: uppercase; margin: auto 0 .3em; max-width: 13ch; }
+.new p { font-size: clamp(.65rem, 1.5vw, 1rem); color: #cfd5d9; margin: 0 0 4%; max-width: 40ch; }
+.new .row { display: flex; gap: 2%; flex-wrap: wrap; }
+.new .row span { background: var(--hivis); color: #000; font-weight: 700; font-size: clamp(.6rem, 1.4vw, .95rem); padding: .6em 1em; text-transform: uppercase; }
+.new .row span + span { background: transparent; color: #fff; outline: 2px solid rgba(255,255,255,.4); outline-offset: -2px; }
+.new .stars { font-size: clamp(.55rem, 1.2vw, .85rem); color: #cfd5d9; margin-top: 3%; }
+.new .stars b { color: var(--caution); letter-spacing: .1em; }
+.new svg.hill { position: absolute; right: -5%; top: 18%; width: 55%; opacity: .25; }
+
+/* Calculator */
+.calc { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2.5rem; align-items: stretch; }
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.field { display: grid; gap: .45rem; margin-bottom: 1.6rem; }
+.field label { font-weight: 600; display: flex; justify-content: space-between; gap: 1rem; }
+.field label output { font: 500 .95rem var(--mono); color: var(--hivis); }
+input[type="range"] { width: 100%; accent-color: var(--hivis); }
+.readout { background: var(--basalt-2); border: 1px solid var(--line); padding: 2rem; display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; min-width: 0; }
+.readout::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: repeating-linear-gradient(-45deg, var(--caution) 0 12px, var(--basalt) 12px 24px); }
+.readout .big { font: 900 clamp(3rem, 9vw, 5.5rem)/1 var(--display); color: var(--hivis); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.readout small { color: var(--muted); display: block; margin-top: .8rem; }
+
+/* Chat demo */
+.chatgrid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 3rem; align-items: center; }
+@media (max-width: 900px) { .chatgrid { grid-template-columns: 1fr; } }
+.chat { background: var(--basalt-2); border: 1px solid var(--line); display: flex; flex-direction: column; height: 520px; max-width: 100%; }
+.chat header { display: flex; align-items: center; gap: .7rem; padding: .9rem 1.1rem; border-bottom: 1px solid var(--line); }
+.chat header .av { width: 34px; height: 34px; background: var(--hivis); display: grid; place-items: center; color: var(--hivis-ink); font: 900 1rem var(--display); }
+.chat header small { display: block; color: var(--ok); font-size: .78rem; }
+.log { flex: 1; overflow-y: auto; padding: 1.1rem; display: flex; flex-direction: column; gap: .6rem; }
+.msg { max-width: 85%; padding: .65rem .9rem; font-size: .95rem; line-height: 1.4; animation: drop .35s ease-out; }
+.msg.bot { background: var(--steel); align-self: flex-start; border-radius: 2px 14px 14px 14px; }
+.msg.me { background: var(--hivis); color: var(--hivis-ink); align-self: flex-end; border-radius: 14px 2px 14px 14px; font-weight: 600; }
+.msg.card { background: transparent; border: 1px dashed var(--hivis); font: 500 .82rem/1.55 var(--mono); max-width: 100%; }
+.msg.card b { color: var(--hivis); font-weight: 500; }
+.chips { display: flex; flex-wrap: wrap; gap: .45rem; padding: .8rem 1.1rem 1rem; border-top: 1px solid var(--line); min-height: 64px; }
+.chips button { background: transparent; color: var(--text); border: 1px solid var(--line); padding: .55rem .85rem; font: 600 .88rem var(--body); cursor: pointer; transition: border-color .2s, color .2s; }
+.chips button:hover { border-color: var(--hivis); color: var(--hivis); }
+.chips form { display: flex; gap: .45rem; width: 100%; }
+.chips input { flex: 1; min-width: 0; background: var(--basalt); border: 1px solid var(--line); color: var(--text); padding: .6rem .8rem; font: 500 .95rem var(--body); }
+.typing { display: inline-flex; gap: 4px; }
+.typing i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); animation: blink 1s infinite; }
+.typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes blink { 50% { opacity: .2; } }
+.fine { font-size: .82rem; color: var(--muted); }
+
+/* Process */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; counter-reset: s; }
+.steps li { counter-increment: s; border-top: 3px solid var(--concrete-ink); padding-top: 1.2rem; min-width: 0; }
+.steps li::before { content: "Step 0" counter(s); display: block; font: 500 .78rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #b84c00; margin-bottom: .6rem; }
+.steps p { color: var(--concrete-muted); font-size: .98rem; }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+
+/* Pricing */
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; align-items: start; }
+@media (max-width: 900px) { .plans { grid-template-columns: 1fr; } }
+.plan { border: 1px solid var(--line); padding: 2rem; background: var(--basalt-2); min-width: 0; }
+.plan.pick { border: 2px solid var(--hivis); position: relative; }
+.plan.pick::before { content: "Most crews pick this"; position: absolute; top: -.85rem; left: 1.5rem; background: var(--hivis); color: var(--hivis-ink); font: 700 .75rem/1 var(--body); text-transform: uppercase; letter-spacing: .06em; padding: .45rem .7rem; }
+.plan .price { font: 900 3rem/1 var(--display); margin: .6rem 0 .2rem; font-variant-numeric: tabular-nums; }
+.plan .price small { font: 500 1rem var(--body); color: var(--muted); }
+.plan .setup { color: var(--muted); font-size: .9rem; margin-bottom: 1.4rem; }
+.plan ul { list-style: none; padding: 0; margin: 0 0 1.8rem; display: grid; gap: .55rem; font-size: .97rem; }
+.plan li { display: grid; grid-template-columns: 18px 1fr; gap: .6rem; }
+.plan li::before { content: ""; width: 10px; height: 10px; margin-top: .5em; background: var(--hivis); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.plan .btn { width: 100%; }
+
+/* Region */
+.region { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+@media (max-width: 900px) { .region { grid-template-columns: 1fr; } }
+.towns { columns: 2; column-gap: 2rem; font: 500 .95rem/2 var(--mono); color: var(--muted); padding: 0; list-style: none; margin: 1.5rem 0 0; }
+.towns li::before { content: "› "; color: var(--hivis); }
+.map { border: 1px solid var(--line); background: var(--basalt-2); }
+.map text { font: 500 11px var(--mono); fill: var(--muted); }
+.map .hq { fill: var(--hivis); }
+.map .pulse { fill: none; stroke: var(--hivis); animation: ring 2.4s ease-out infinite; transform-origin: 236px 150px; }
+@keyframes ring { from { r: 6; opacity: 1; } to { r: 46; opacity: 0; } }
+
+/* FAQ */
+.faq { display: grid; gap: .6rem; max-width: 860px; }
+.faq details { border: 1px solid var(--line); background: var(--basalt-2); }
+.faq summary { cursor: pointer; padding: 1.15rem 1.3rem; font-weight: 700; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--hivis); font: 900 1.6rem/1 var(--display); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { padding: 0 1.3rem 1.2rem; color: var(--muted); margin: 0; }
+
+/* Contact */
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+@media (max-width: 900px) { .contact { grid-template-columns: 1fr; } }
+form.talk { display: grid; gap: 1rem; background: var(--concrete); color: var(--concrete-ink); padding: clamp(1.5rem, 4vw, 2.5rem); min-width: 0; }
+form.talk label { display: grid; gap: .35rem; font-weight: 600; font-size: .92rem; }
+form.talk input, form.talk select { width: 100%; padding: .85rem .9rem; border: 2px solid #c7c1b3; background: #f3efe6; color: var(--concrete-ink); font: 500 1rem var(--body); color-scheme: light; }
+form.talk input:focus, form.talk select:focus { outline: none; border-color: var(--concrete-ink); }
+form.talk .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 520px) { form.talk .two { grid-template-columns: 1fr; } }
+form.talk .err { color: #a32000; font-size: .85rem; min-height: 1.2em; }
+.done { text-align: center; padding: 2rem 0; }
+.done h3 { color: #b84c00; }
+.callbox { font: 900 clamp(2rem, 6vw, 3.4rem)/1 var(--display); color: var(--hivis); user-select: all; }
+
+footer { border-top: 1px solid var(--line); padding-block: 2.5rem; color: var(--muted); font-size: .88rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+footer p { margin: 0; max-width: 70ch; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Basalt and Byte, top of page">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 28 13 5h6l10 23z" fill="#ff7a1a"/><path d="M10 28l6-13 6 13z" fill="#121417"/><rect x="3" y="27" width="26" height="2" fill="#ebe6dc"/></svg>
+      <span>Basalt <b>&amp;</b> Byte</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#services">Services</a><a href="#roi">Missed calls</a><a href="#assistant">AI assistant</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="#talk">Book a shop talk</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1" style="padding:0">
+    <svg class="ridge" viewBox="0 0 1600 160" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 120 140 70l90 40 160-90 120 80 110-50 150 70 140-100 130 90 120-40 140 60 110-30 90 40v80H0z" fill="#1a1e22"/>
+      <path d="M0 140 180 105l120 25 200-55 150 55 170-35 200 45 160-40 200 40 220-30v90H0z" fill="#121417"/>
+    </svg>
+    <div class="wrap">
+      <div>
+        <p class="tag">Inland Northwest · Contractors · Mining · Timber · Trucking</p>
+        <h1 id="h1">Marketing for the crews that <span>build the Northwest.</span></h1>
+        <p class="lead">Websites, Google visibility, recruiting pages and an AI assistant that answers after hours. Built for excavators, roofers, drillers, loggers and haulers from Spokane to the Silver Valley.</p>
+        <div class="actions">
+          <a class="btn" href="#talk">Book a 20-minute shop talk</a>
+          <a class="btn ghost" href="#assistant">Try the AI assistant</a>
+        </div>
+        <div class="proof">
+          <div><b>14 days</b>from ride-along to launch</div>
+          <div><b>No contracts</b>month to month</div>
+          <div><b>You own it</b>site, domain and data</div>
+        </div>
+      </div>
+      <div class="phone" aria-label="Example notifications a client's phone receives from their new website">
+        <div class="clock" data-clock>6:42</div>
+        <div class="date">Tuesday · Coeur d'Alene</div>
+        <div class="feed" data-feed aria-live="off"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="Trades we work with">
+    <div>
+      <span>Excavation</span><span>Septic</span><span>Concrete</span><span>Roofing</span><span>Well drilling</span><span>Logging</span><span>Mining services</span><span>Heavy haul</span><span>Welding &amp; fab</span><span>HVAC</span><span>Paving</span><span>Land clearing</span>
+      <span aria-hidden="true">Excavation</span><span aria-hidden="true">Septic</span><span aria-hidden="true">Concrete</span><span aria-hidden="true">Roofing</span><span aria-hidden="true">Well drilling</span><span aria-hidden="true">Logging</span><span aria-hidden="true">Mining services</span><span aria-hidden="true">Heavy haul</span><span aria-hidden="true">Welding &amp; fab</span><span aria-hidden="true">HVAC</span><span aria-hidden="true">Paving</span><span aria-hidden="true">Land clearing</span>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">What we do</p>
+        <h2 id="svc-h">Everything that gets your phone ringing.</h2>
+        <p class="lead">One crew handles all of it, so you're not juggling a web guy, an SEO company and a hiring board.</p>
+      </div>
+      <div class="services">
+        <article class="svc"><span class="code">WEB-01</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="14"/><path d="M3 8h18M8 21h8M12 18v3"/></svg><h3>Websites that work on a job site</h3><p>Fast on one bar of signal, built around your real jobs and photos, with quote requests that land on your phone.</p></article>
+        <article class="svc"><span class="code">MAP-02</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><h3>Google Maps &amp; local search</h3><p>Google Business Profile, service-area pages for every town you work, review requests and Local Services Ads.</p></article>
+        <article class="svc"><span class="code">HIRE-03</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 21v-2a5 5 0 0 1 5-5h2"/><circle cx="10" cy="7" r="4"/><path d="M16 15h6M19 12v6"/></svg><h3>Recruiting pages</h3><p>One-minute mobile applications for operators, drivers and laborers, with jobs listed in Google's job search.</p></article>
+        <article class="svc"><span class="code">AI-04</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg><h3>AI quote assistant</h3><p>Answers at 9 p.m. on a Sunday, gathers job details and photos, screens applicants, and texts you a complete lead.</p></article>
+        <article class="svc"><span class="code">ADS-05</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 11v2a2 2 0 0 0 2 2h2l5 4V5L7 9H5a2 2 0 0 0-2 2z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><h3>Ads that pay for themselves</h3><p>Google and Facebook campaigns aimed at the towns and jobs you want, paused in winter if that's your slow season.</p></article>
+        <article class="svc"><span class="code">RPT-06</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>A report you'll actually read</h3><p>One page a month: calls, quote requests, applicants and reviews. No jargon and no 40-slide decks.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" aria-labelledby="ba-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">Before &amp; after</p>
+        <h2 id="ba-h">Your truck looks sharp. Does your website?</h2>
+        <p class="lead">Drag the slider. Customers judge your work by your website before they ever see your work.</p>
+      </div>
+      <div class="ba" data-ba>
+        <div class="pane before" aria-hidden="true">
+          <div class="old">
+            <div class="banner">~*~ WELCOME TO RIDGELINE DIRT WORKS ~*~</div>
+            <div class="marq">★ CALL US FOR ALL YOUR DIRT NEEDS ★ FREE ESTIMATES ★ WE ARE THE BEST ★ CALL US FOR ALL YOUR DIRT NEEDS ★</div>
+            <div class="uc"><i></i> THIS PAGE IS UNDER CONSTRUCTION <i></i></div>
+            <div class="links">Home | About Us | Services | Photo Gallery (coming soon) | Guestbook</div>
+            <div class="tiny">Best viewed in Internet Explorer 6.0 at 800x600</div>
+            <div class="count">VISITORS: 000412</div>
+            <div class="tiny">Last updated: March 2011 · email: ridgelinedirt@aol.example</div>
+          </div>
+        </div>
+        <div class="pane after" aria-hidden="true">
+          <div class="new">
+            <svg class="hill" viewBox="0 0 200 100"><path d="M0 100 60 20l30 30 40-45 70 95z" fill="#fff"/></svg>
+            <div class="bar"><span>Ridgeline Excavation</span><em>We're hiring operators</em></div>
+            <h4>Excavation &amp; septic in Kootenai County</h4>
+            <p>Driveways, foundations, septic installs and land clearing. Licensed, bonded and insured. Quotes within one business day.</p>
+            <div class="row"><span>Get a free quote</span><span>Send a photo</span></div>
+            <div class="stars"><b>★★★★★</b> 4.9 from 127 Google reviews · Rathdrum · Hayden · Spirit Lake</div>
+          </div>
+        </div>
+        <span class="handle" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="55" aria-label="Compare the new website with the old one">
+      </div>
+      <div class="ba-labels"><span>After: built by us</span><span>Before: built in 2011</span></div>
+    </div>
+  </section>
+
+  <section id="roi" aria-labelledby="roi-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">Run the numbers</p>
+        <h2 id="roi-h">What are missed calls costing you?</h2>
+        <p class="lead">You can't answer the phone from inside an excavator. Here's what those missed calls add up to over a year.</p>
+      </div>
+      <div class="calc">
+        <form data-calc onsubmit="return false">
+          <div class="field">
+            <label for="jobv">Average job value <output for="jobv" data-out="jobv">$4,500</output></label>
+            <input id="jobv" type="range" min="500" max="50000" step="500" value="4500">
+          </div>
+          <div class="field">
+            <label for="missed">Missed calls or web visitors per week <output for="missed" data-out="missed">3</output></label>
+            <input id="missed" type="range" min="1" max="30" step="1" value="3">
+          </div>
+          <div class="field">
+            <label for="close">How many would turn into jobs <output for="close" data-out="close">25%</output></label>
+            <input id="close" type="range" min="5" max="80" step="5" value="25">
+          </div>
+          <p class="fine">Assumes 50 working weeks a year. Your numbers stay in your browser.</p>
+        </form>
+        <div class="readout" aria-live="polite">
+          <span class="tag" style="margin:0 0 .8rem">Work walking away each year</span>
+          <div class="big" data-total>$168,750</div>
+          <small data-detail>That's about 38 jobs a year. Answering after hours, even with an assistant, gets many of them back.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="assistant" style="background:var(--basalt-2);border-block:1px solid var(--line)" aria-labelledby="ai-h">
+    <div class="wrap chatgrid">
+      <div>
+        <p class="tag">Try it</p>
+        <h2 id="ai-h">An assistant that never misses a call.</h2>
+        <p class="lead">This is what your customers and job applicants see on your site at 9 p.m. It asks the right questions for your trade, gets photos, and texts you a lead that's ready to quote.</p>
+        <ul class="towns" style="columns:1;font-family:var(--body);font-size:1rem;line-height:1.9">
+          <li>Trained on your services, pricing policy and service area</li>
+          <li>Never quotes prices or promises dates; that stays with you</li>
+          <li>Screens applicants for CDL, equipment and experience</li>
+          <li>Sends emergencies straight to your phone</li>
+        </ul>
+      </div>
+      <div>
+        <div class="chat" data-chat>
+          <header><span class="av">R</span><div><strong>Ridgeline Excavation</strong><small>● Assistant online</small></div></header>
+          <div class="log" data-log role="log" aria-live="polite"></div>
+          <div class="chips" data-chips></div>
+        </div>
+        <p class="fine" style="margin-top:.7rem">Scripted demo for a sample client. The real assistant runs on Claude, an AI model by Anthropic, and is set up for each business.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">How it works</p>
+        <h2 id="how-h">Two weeks. One ride-along. No homework.</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Ride-along</h3><p>We come to your yard or job site, take the photos, and learn how you actually win work. An hour of your time, tops.</p></li>
+        <li><h3>Build</h3><p>We write the copy, build the site and set up Google. You get a link to review it on your phone.</p></li>
+        <li><h3>Launch</h3><p>We go live, connect your phone and email, turn on the assistant and start asking past customers for reviews.</p></li>
+        <li><h3>Report</h3><p>Every month you get one page: calls, quote requests, applicants and reviews, plus what we're doing next.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="pricing" aria-labelledby="price-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">Pricing</p>
+        <h2 id="price-h">Straight pricing. No contracts.</h2>
+        <p class="lead">Month to month. Pause in your slow season. If you leave, the site and domain go with you.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Starter Rig</h3>
+          <div class="price">$149<small>/mo</small></div>
+          <div class="setup">+ $2,500 one-time build</div>
+          <ul><li>5-page website with quote form</li><li>Google Business Profile setup</li><li>Hosting, security and updates</li><li>Two small edits a month</li></ul>
+          <a class="btn ghost" href="#talk">Start here</a>
+        </article>
+        <article class="plan pick">
+          <h3>Full Crew</h3>
+          <div class="price">$449<small>/mo</small></div>
+          <div class="setup">+ $4,500 one-time build</div>
+          <ul><li>Everything in Starter Rig</li><li>Service-area pages for up to 10 towns</li><li>Recruiting page with quick apply</li><li>AI quote assistant</li><li>Review requests and monthly report</li></ul>
+          <a class="btn" href="#talk">Book a shop talk</a>
+        </article>
+        <article class="plan">
+          <h3>Fleet</h3>
+          <div class="price">$899<small>/mo</small></div>
+          <div class="setup">+ $7,500 one-time build</div>
+          <ul><li>Everything in Full Crew</li><li>Google &amp; Facebook ad management</li><li>Monthly project write-ups and photos</li><li>Multiple locations or divisions</li><li>Quarterly strategy meeting</li></ul>
+          <a class="btn ghost" href="#talk">Talk fleet</a>
+        </article>
+      </div>
+      <p class="fine" style="margin-top:1.5rem">Ad spend is paid directly to Google or Facebook and isn't included. Sample pricing for this concept site.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--basalt-2);border-block:1px solid var(--line)" aria-labelledby="region-h">
+    <div class="wrap region">
+      <div>
+        <p class="tag">Where we work</p>
+        <h2 id="region-h">Local. We'll come to your yard.</h2>
+        <p class="lead">Based in Coeur d'Alene and on the road across North Idaho, Eastern Washington and Western Montana. If it's within a tank of gas, we'll do the ride-along in person.</p>
+        <ul class="towns">
+          <li>Coeur d'Alene</li><li>Spokane</li><li>Post Falls</li><li>Spokane Valley</li><li>Hayden</li><li>Sandpoint</li><li>Kellogg</li><li>Wallace</li><li>Moscow</li><li>Lewiston</li><li>Bonners Ferry</li><li>Missoula</li>
+        </ul>
+      </div>
+      <figure class="map" style="margin:0" aria-label="Stylized map of the Inland Northwest service area centered on Coeur d'Alene">
+        <svg viewBox="0 0 400 300" role="img" aria-hidden="true">
+          <g stroke="rgba(233,228,218,.08)"><path d="M0 50h400M0 100h400M0 150h400M0 200h400M0 250h400M50 0v300M100 0v300M150 0v300M200 0v300M250 0v300M300 0v300M350 0v300"/></g>
+          <path d="M222 10v280" stroke="rgba(233,228,218,.3)" stroke-dasharray="4 5"/>
+          <path d="M300 10c-10 60 10 90 -6 140s20 80 6 140" stroke="rgba(233,228,218,.2)" stroke-dasharray="4 5" fill="none"/>
+          <text x="140" y="22">WA</text><text x="240" y="22">ID</text><text x="320" y="22">MT</text>
+          <path d="M238 160c6 10 2 22 8 34" stroke="#5f8ea0" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
+          <circle class="pulse" cx="236" cy="150" r="6"/>
+          <circle class="hq" cx="236" cy="150" r="6"/><text x="246" y="146" style="fill:#ff7a1a">COEUR D'ALENE</text>
+          <circle cx="196" cy="148" r="4" fill="#ebe6dc"/><text x="140" y="140">SPOKANE</text>
+          <circle cx="226" cy="146" r="3" fill="#a3aab0"/>
+          <circle cx="246" cy="70" r="4" fill="#ebe6dc"/><text x="254" y="74">SANDPOINT</text>
+          <circle cx="252" cy="30" r="3" fill="#a3aab0"/><text x="260" y="34">BONNERS FERRY</text>
+          <circle cx="272" cy="160" r="4" fill="#ebe6dc"/><text x="270" y="178">KELLOGG</text>
+          <circle cx="286" cy="158" r="3" fill="#a3aab0"/>
+          <circle cx="236" cy="236" r="4" fill="#ebe6dc"/><text x="244" y="240">MOSCOW</text>
+          <circle cx="226" cy="272" r="4" fill="#ebe6dc"/><text x="160" y="276">LEWISTON</text>
+          <circle cx="372" cy="196" r="4" fill="#ebe6dc"/><text x="322" y="214">MISSOULA</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="head"><p class="tag">Straight answers</p><h2 id="faq-h">Questions we hear at the yard</h2></div>
+      <div class="faq">
+        <details><summary>Do I really need a website? I get all my work from word of mouth.</summary><p>Word of mouth is great, and almost everyone you're referred to still looks you up before they call. A good site makes the referral stick. It's also where job applicants check you out.</p></details>
+        <details><summary>Who owns the website and domain?</summary><p>You do. The domain is registered in your name, and if you ever leave, we hand over everything: site, domain, Google profile and logins.</p></details>
+        <details><summary>Am I locked into a contract?</summary><p>No. The build is a one-time fee, and the monthly plan is month to month. Seasonal businesses can pause the monthly plan over winter.</p></details>
+        <details><summary>I don't have time for this. How much of my time does it take?</summary><p>About an hour for the ride-along, then 15 minutes to review the site on your phone. We write everything and take the photos.</p></details>
+        <details><summary>Will the AI assistant say something wrong to a customer?</summary><p>It only answers from what we set up with you, it never gives prices or promises dates, and it hands anything unusual to you. You can read every conversation.</p></details>
+        <details><summary>Do you work with mining and industrial companies, not just residential trades?</summary><p>Yes. For commercial, mining-services and industrial firms we focus on credentials, safety records, project portfolios and recruiting, since your customers are other companies.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" style="background:var(--basalt-2);border-top:1px solid var(--line)" aria-labelledby="talk-h">
+    <div class="wrap contact">
+      <div>
+        <p class="tag">Shop talk</p>
+        <h2 id="talk-h">20 minutes. No pitch deck.</h2>
+        <p class="lead">Tell us about your outfit. We'll look at your current site and Google listing before we talk, and you'll leave with three things to fix, whether or not you hire us.</p>
+        <p style="margin-top:2rem;color:var(--muted)">Rather call or text?</p>
+        <p class="callbox">(208) 555-0187</p>
+        <p class="fine">Mon–Fri, 7 a.m.–5 p.m. Pacific · Coeur d'Alene, Idaho</p>
+      </div>
+      <form class="talk" data-talk novalidate>
+        <div data-fields>
+          <div class="two">
+            <label for="t-name">Your name<input id="t-name" name="name" autocomplete="name" required></label>
+            <label for="t-biz">Business name<input id="t-biz" name="business" autocomplete="organization" required></label>
+          </div>
+          <div class="two" style="margin-top:1rem">
+            <label for="t-trade">Trade
+              <select id="t-trade" name="trade"><option>Excavation &amp; site work</option><option>Septic</option><option>Concrete</option><option>Roofing</option><option>Well drilling</option><option>Logging &amp; timber</option><option>Mining services</option><option>Trucking &amp; haul</option><option>Other trade</option></select>
+            </label>
+            <label for="t-town">Town<input id="t-town" name="town" placeholder="Post Falls"></label>
+          </div>
+          <label for="t-phone" style="margin-top:1rem">Mobile number<input id="t-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(208) 555-0100"></label>
+          <label for="t-when" style="margin-top:1rem">Best time to talk
+            <select id="t-when" name="when"><option>Early morning (before 7)</option><option>Lunch</option><option>After 5</option><option>Text me first</option></select>
+          </label>
+          <p class="err" data-err></p>
+          <button class="btn" type="submit" style="width:100%">Book my shop talk</button>
+        </div>
+        <div class="done" data-done hidden tabindex="-1">
+          <h3>You're on the list.</h3>
+          <p>We'll text you within one business day to set a time. Demo mode: this concept form isn't connected yet.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:var(--text)">Basalt &amp; Byte</strong> · Coeur d'Alene, Idaho · Marketing for Inland Northwest contractors and trades.</p>
+    <p>Concept website: the business, clients, figures and prices shown are samples for demonstration.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "ProfessionalService", "@id": "https://www.basaltandbyte.example/#agency", "name": "Basalt & Byte", "url": "https://www.basaltandbyte.example/",
+      "description": "Websites, local SEO, recruiting pages and AI quote assistants for contractors, mining services, logging, trucking and trade businesses in the Inland Northwest.",
+      "telephone": "+1-208-555-0187",
+      "address": { "@type": "PostalAddress", "addressLocality": "Coeur d'Alene", "addressRegion": "ID", "addressCountry": "US" },
+      "areaServed": ["Coeur d'Alene, ID", "Spokane, WA", "Post Falls, ID", "Sandpoint, ID", "Kellogg, ID", "Lewiston, ID", "Moscow, ID", "Missoula, MT"],
+      "knowsAbout": ["Contractor websites", "Local SEO", "Google Business Profile", "Recruiting", "AI chat assistants"],
+      "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Marketing plans", "itemListElement": [
+        { "@type": "Offer", "name": "Starter Rig", "price": "149", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Full Crew", "price": "449", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Fleet", "price": "899", "priceCurrency": "USD" } ] } },
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "Who owns the website and domain?", "acceptedAnswer": { "@type": "Answer", "text": "You do. The domain is registered in your name, and if you leave we hand over the site, domain, Google profile and logins." } },
+      { "@type": "Question", "name": "Am I locked into a contract?", "acceptedAnswer": { "@type": "Answer", "text": "No. The build is a one-time fee and the monthly plan is month to month. Seasonal businesses can pause over winter." } },
+      { "@type": "Question", "name": "How much of my time does it take?", "acceptedAnswer": { "@type": "Answer", "text": "About an hour for the ride-along, then 15 minutes to review the site on your phone." } },
+      { "@type": "Question", "name": "Will the AI assistant say something wrong to a customer?", "acceptedAnswer": { "@type": "Answer", "text": "It only answers from what is set up with you, never gives prices or promises dates, and hands anything unusual to you." } }
+    ] }
+  ]
+}
+</script>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Phone: incoming leads */
+  const feed = $("[data-feed]");
+  const notes = [
+    ["Quote request", "9:12 PM", "<strong>Septic inspection, Rathdrum.</strong> Selling the house in May. 2 photos attached."],
+    ["Job applicant", "9:40 PM", "<strong>Excavator operator, 8 yrs.</strong> CDL-A, can start Monday."],
+    ["Google Maps call", "6:05 AM", "<strong>Missed call → auto-text sent.</strong> Driveway regrade in Post Falls."],
+    ["New review", "6:31 AM", "<strong>★★★★★</strong> “Showed up when they said and left it cleaner than they found it.”"],
+    ["Quote request", "6:40 AM", "<strong>Shop foundation, 40×60, Hayden.</strong> Plans attached."],
+  ];
+  const render = (n) => {
+    const d = document.createElement("div");
+    d.className = "note";
+    d.innerHTML = `<div class="who"><i>${n[0]}</i><span>${n[1]}</span></div>${n[2]}`;
+    return d;
+  };
+  if (feed) {
+    if (calm) notes.slice(0, 4).forEach((n) => feed.append(render(n)));
+    else {
+      notes.slice(0, 2).forEach((n) => feed.append(render(n)));
+      let i = 2;
+      setInterval(() => {
+        feed.prepend(render(notes[i % notes.length]));
+        while (feed.children.length > 4) feed.lastElementChild.remove();
+        i++;
+      }, 3200);
+    }
+  }
+
+  /* Before / after */
+  const ba = $("[data-ba]");
+  if (ba) {
+    const r = $("input", ba);
+    const set = () => ba.style.setProperty("--split", r.value + "%");
+    r.addEventListener("input", set); set();
+  }
+
+  /* Missed-call calculator */
+  const calc = $("[data-calc]");
+  if (calc) {
+    const money = (n) => "$" + Math.round(n).toLocaleString("en-US");
+    const upd = () => {
+      const v = +$("#jobv").value, m = +$("#missed").value, c = +$("#close").value;
+      $("[data-out=jobv]").textContent = money(v);
+      $("[data-out=missed]").textContent = m;
+      $("[data-out=close]").textContent = c + "%";
+      const jobs = m * 50 * (c / 100);
+      $("[data-total]").textContent = money(jobs * v);
+      $("[data-detail]").textContent = `That's about ${Math.round(jobs)} jobs a year. Answering after hours, even with an assistant, gets many of them back.`;
+    };
+    calc.addEventListener("input", upd); upd();
+  }
+
+  /* Scripted assistant demo */
+  const log = $("[data-log]"), chips = $("[data-chips]");
+  if (log) {
+    const lead = {};
+    const say = (text, who = "bot", cls = "") => {
+      const m = document.createElement("div");
+      m.className = `msg ${who} ${cls}`;
+      m.innerHTML = text;
+      log.append(m);
+      log.scrollTop = log.scrollHeight;
+    };
+    const bot = (text, next, cls) => {
+      chips.innerHTML = "";
+      const t = document.createElement("div");
+      t.className = "msg bot";
+      t.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>';
+      log.append(t); log.scrollTop = log.scrollHeight;
+      setTimeout(() => { t.remove(); say(text, "bot", cls); next && next(); }, calm ? 0 : 650);
+    };
+    const offer = (opts, cb) => {
+      chips.innerHTML = "";
+      opts.forEach((o) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.textContent = o;
+        b.onclick = () => { say(o, "me"); cb(o); };
+        chips.append(b);
+      });
+    };
+    const ask = (placeholder, cb) => {
+      chips.innerHTML = "";
+      const f = document.createElement("form");
+      f.innerHTML = `<input aria-label="${placeholder}" placeholder="${placeholder}" required><button type="submit">Send</button>`;
+      f.onsubmit = (e) => { e.preventDefault(); const v = f.querySelector("input").value.trim(); if (!v) return; say(v.replace(/[<>&]/g, ""), "me"); cb(v.replace(/[<>&]/g, "")); };
+      chips.append(f);
+      f.querySelector("input").focus({ preventScroll: true });
+    };
+    const restart = () => offer(["Start over"], () => { log.innerHTML = ""; start(); });
+
+    const start = () => bot("Hey, this is the Ridgeline Excavation assistant. What can we help with?", () =>
+      offer(["Septic", "Excavation or grading", "Driveway or gravel", "I'm looking for work"], (o) => {
+        lead.type = o;
+        if (o === "I'm looking for work") return hire();
+        if (o === "Septic") return bot("Is anything backing up or surfacing right now?", () =>
+          offer(["Yes, it's an emergency", "No, it's planned work"], (e) => {
+            if (e.startsWith("Yes")) return bot("Call or text <b>(208) 555-0143</b> now. That goes straight to the on-call operator, day or night.", restart);
+            town();
+          }));
+        town();
+      }));
+    const town = () => bot("Which town is the job in?", () =>
+      offer(["Coeur d'Alene", "Post Falls", "Hayden", "Rathdrum", "Somewhere else"], (t) => { lead.town = t; photo(); }));
+    const photo = () => bot("Got a photo of the site? It helps us quote faster.", () =>
+      offer(["Attach photo (demo)", "Skip for now"], (p) => { lead.photo = p.startsWith("Attach") ? "1 photo" : "none"; when(); }));
+    const when = () => bot("When are you hoping to get this done?", () =>
+      offer(["ASAP", "This month", "This season", "Just pricing it out"], (w) => { lead.when = w; contact(); }));
+    const contact = () => bot("Last thing: what's your name and the best number to reach you?", () =>
+      ask("Name and phone", (c) => { lead.contact = c; done(); }));
+    const done = () => bot("Thanks! Tom will call you by the end of the next business day with next steps. We don't quote over chat, since every site is different.", () => {
+      say(`<b>TEXT SENT TO TOM</b><br>New lead: ${lead.type}<br>Town: ${lead.town}<br>Timing: ${lead.when}<br>Photos: ${lead.photo}<br>Contact: ${lead.contact}`, "bot", "card");
+      restart();
+    });
+    const hire = () => bot("Great, we're hiring. Do you have a CDL?", () =>
+      offer(["CDL-A", "CDL-B", "No CDL"], (cdl) => { lead.cdl = cdl;
+        bot("What equipment have you run?", () =>
+          offer(["Excavator", "Dozer", "Dump truck", "Skid steer", "Laborer, ready to learn"], (eq) => { lead.eq = eq;
+            bot("How many years of experience?", () =>
+              offer(["Under 1", "1–3", "3–5", "5+"], (y) => { lead.yrs = y;
+                bot("What's your name and phone number?", () =>
+                  ask("Name and phone", (c) => {
+                    bot("Got it. The crew lead will reach out within two days.", () => {
+                      say(`<b>APPLICANT SENT TO TOM</b><br>CDL: ${lead.cdl}<br>Equipment: ${eq}<br>Experience: ${y} yrs<br>Contact: ${c}`, "bot", "card");
+                      restart();
+                    });
+                  }));
+              }));
+          }));
+      }));
+    start();
+  }
+
+  /* Shop talk form (demo) */
+  const talk = $("[data-talk]");
+  if (talk) {
+    const tel = $("#t-phone");
+    tel.addEventListener("input", () => {
+      const d = tel.value.replace(/\D/g, "").slice(0, 10);
+      tel.value = d.length > 6 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : d.length > 3 ? `(${d.slice(0, 3)}) ${d.slice(3)}` : d;
+    });
+    talk.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const err = $("[data-err]", talk);
+      const missing = ["#t-name", "#t-biz"].some((s) => !$(s).value.trim());
+      if (missing) { err.textContent = "Add your name and business name so we know who we're calling."; return; }
+      if (tel.value.replace(/\D/g, "").length < 10) { err.textContent = "Enter a 10-digit mobile number."; tel.focus(); return; }
+      err.textContent = "";
+      $("[data-fields]", talk).hidden = true;
+      const done = $("[data-done]", talk);
+      done.hidden = false; done.focus();
+    });
+  }
+})();
+</script>
+</body>
+</html>

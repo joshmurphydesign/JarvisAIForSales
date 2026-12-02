@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /_src/
-
-Sitemap: https://www.silverlarchlaw.example/sitemap.xml
