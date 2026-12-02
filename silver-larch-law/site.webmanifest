@@ -1,0 +1,9 @@
+{
+  "name": "Silver Larch Law Group",
+  "short_name": "Silver Larch",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#08212b",
+  "icons": [{ "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

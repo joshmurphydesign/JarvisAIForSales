@@ -1,0 +1,130 @@
+<!--meta {"title": "Contact a Coeur d'Alene Lawyer | Free Case Review | Silver Larch Law", "desc": "Request a free, confidential consultation with Silver Larch Law Group in downtown Coeur d'Alene, Idaho. Call (208) 555-0142 or send a secure message. Same-day callbacks on business days.", "active": "contact"} -->
+<main id="main">
+  <section class="page-hero on-dark">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol></nav>
+      <p class="eyebrow">Free case review</p>
+      <h1>Tell us what's going on.</h1>
+      <p class="lead">Three short steps, about two minutes. An attorney, not a call center, reviews every request.</p>
+    </div>
+    {{RIDGE}}
+  </section>
+
+  <section aria-label="Consultation request" style="padding-top:3rem">
+    <div class="container contact-grid">
+      <form class="wizard reveal" data-wizard novalidate action="#" method="post" aria-labelledby="form-title">
+        <h2 id="form-title" class="sr-only" style="position:absolute;left:-9999px">Consultation request form</h2>
+        <div class="wizard-body">
+          <div class="wizard-top"><span data-step-label>Step 1 of 3</span><span class="draft-note">Progress saves on this device</span></div>
+          <div class="wizard-bar" aria-hidden="true"><i></i></div>
+
+          <div class="wstep active">
+            <fieldset>
+              <legend><h3 style="margin:0 0 .25rem">What can we help with?</h3></legend>
+              <div class="radio-tiles">
+                <label><input type="radio" name="area" value="injury" required><span>Personal injury</span></label>
+                <label><input type="radio" name="area" value="property"><span>Real estate &amp; waterfront</span></label>
+                <label><input type="radio" name="area" value="estate"><span>Estate planning</span></label>
+                <label><input type="radio" name="area" value="family"><span>Family law</span></label>
+                <label><input type="radio" name="area" value="business"><span>Business &amp; contracts</span></label>
+                <label><input type="radio" name="area" value="criminal"><span>Criminal defense</span></label>
+              </div>
+              <p class="err" style="color:#b3261e;font-size:.85rem;margin:.5rem 0 0"></p>
+            </fieldset>
+            <fieldset>
+              <legend style="font-weight:600;font-size:.92rem">How urgent is it?</legend>
+              <div class="radio-tiles">
+                <label><input type="radio" name="urgency" value="This week" required><span>This week</span></label>
+                <label><input type="radio" name="urgency" value="This month"><span>This month</span></label>
+                <label><input type="radio" name="urgency" value="Planning ahead"><span>Planning ahead</span></label>
+              </div>
+              <p class="err" style="color:#b3261e;font-size:.85rem;margin:.5rem 0 0"></p>
+            </fieldset>
+          </div>
+
+          <div class="wstep">
+            <h3>A few details</h3>
+            <div class="field">
+              <label for="summary">Briefly, what happened?</label>
+              <textarea id="summary" name="summary" required maxlength="2000" placeholder="A few sentences is plenty. Please don't include sensitive details like Social Security numbers."></textarea>
+              <span class="err"></span>
+            </div>
+            <div class="row">
+              <div class="field"><label for="incident">Key date (if any)</label><input id="incident" name="incident_date" type="date"><span class="err"></span></div>
+              <div class="field"><label for="county">County</label>
+                <select id="county" name="county"><option>Kootenai</option><option>Bonner</option><option>Shoshone</option><option>Benewah</option><option>Boundary</option><option>Other / not sure</option></select><span class="err"></span></div>
+            </div>
+            <div class="field"><label for="other-party">Other people or companies involved (helps us check conflicts)</label><input id="other-party" name="other_parties" type="text" autocomplete="off"><span class="err"></span></div>
+          </div>
+
+          <div class="wstep">
+            <h3>How can we reach you?</h3>
+            <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required><span class="err"></span></div>
+            <div class="row">
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="(208) 555-0100"><span class="err"></span></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err"></span></div>
+            </div>
+            <div class="field"><label for="contact-pref">Best way to reach you</label><select id="contact-pref" name="contact_pref"><option>Phone call</option><option>Text message</option><option>Email</option></select></div>
+            <div class="field">
+              <label class="consent"><input type="checkbox" name="consent" required> I understand that submitting this form does not create an attorney–client relationship, and I shouldn't send confidential details until the firm confirms it can represent me.</label>
+              <span class="err"></span>
+            </div>
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </div>
+
+          <div class="wizard-actions">
+            <button class="btn btn-outline" type="button" data-back hidden>← Back</button>
+            <span></span>
+            <button class="btn" type="button" data-next>Continue →</button>
+            <button class="btn btn-accent" type="submit" data-submit hidden>Send securely</button>
+          </div>
+        </div>
+        <div class="wizard-success" tabindex="-1" role="status">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>
+          <h3>Thank you<span data-name></span>.</h3>
+          <p>An attorney will review your request and reach out by the next business day. If it's urgent, call <a href="tel:{{TEL}}">{{PHONE}}</a>.</p>
+          <p style="font-size:.85rem;color:var(--muted)">Demo mode: this sample form isn't connected to a mailbox yet.</p>
+        </div>
+      </form>
+
+      <aside class="info-card reveal" data-delay="1" aria-label="Office information">
+        <h3>Visit the office</h3>
+        <p style="color:rgba(255,255,255,.75)">Two blocks from the lake, above the bookshop. Free client parking behind the building.</p>
+        <dl>
+          <div><dt>Phone</dt><dd><a href="tel:{{TEL}}">{{PHONE}}</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:hello@silverlarchlaw.example">hello@silverlarchlaw.example</a></dd></div>
+          <div><dt>Address</dt><dd>412 E. Sherman Ave., Suite 200<br>Coeur d'Alene, ID 83814</dd></div>
+          <div><dt>Status</dt><dd data-open-status>Office hours below</dd></div>
+        </dl>
+        <table class="hours"><caption style="position:absolute;left:-9999px">Office hours (Pacific Time)</caption>
+          <tbody>
+            <tr data-day="1"><td>Monday</td><td>8:00 – 5:30</td></tr>
+            <tr data-day="2"><td>Tuesday</td><td>8:00 – 5:30</td></tr>
+            <tr data-day="3"><td>Wednesday</td><td>8:00 – 5:30</td></tr>
+            <tr data-day="4"><td>Thursday</td><td>8:00 – 5:30</td></tr>
+            <tr data-day="5"><td>Friday</td><td>8:00 – 5:30</td></tr>
+            <tr data-day="6"><td>Saturday</td><td>9:00 – 12:00</td></tr>
+            <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <div class="map">
+          <iframe title="Map of downtown Coeur d'Alene" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=-116.7905%2C47.6725%2C-116.7705%2C47.6825&amp;layer=mapnik&amp;marker=47.6777%2C-116.7805"></iframe>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{SITE}}/" },
+      { "@type": "ListItem", "position": 2, "name": "Contact", "item": "{{SITE}}/contact.html" } ] },
+    { "@type": "ContactPage", "name": "Contact Silver Larch Law Group", "url": "{{SITE}}/contact.html", "about": { "@id": "{{SITE}}/#firm" } },
+    { "@type": "LegalService", "@id": "{{SITE}}/#firm", "name": "Silver Larch Law Group", "telephone": "+1-208-555-0142", "email": "hello@silverlarchlaw.example",
+      "address": { "@type": "PostalAddress", "streetAddress": "412 E. Sherman Ave., Suite 200", "addressLocality": "Coeur d'Alene", "addressRegion": "ID", "postalCode": "83814", "addressCountry": "US" },
+      "contactPoint": { "@type": "ContactPoint", "telephone": "+1-208-555-0142", "contactType": "customer service", "areaServed": "US-ID", "availableLanguage": ["English", "Spanish"] } }
+  ]
+}
+</script>
