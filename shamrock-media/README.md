@@ -1,4 +1,4 @@
-# Basalt & Byte — concept agency website
+# Shamrock Media — concept agency website
 
 A one-page concept website for a **fictional** marketing agency that serves contractors, mining services, logging, trucking and other trade businesses in the Inland Northwest (North Idaho, Eastern Washington, Western Montana). The agency name, clients, figures, phone numbers and prices are samples.
 
@@ -21,7 +21,7 @@ It's a single self-contained file, `index.html`, with all styles and scripts inl
 
 ## Before going live
 
-1. Replace the agency name, phone number and the placeholder domain `basaltandbyte.example`. The domain appears in `index.html`, `sitemap.xml` and `robots.txt`.
+1. Replace the agency name, phone number and the placeholder domain `shamrockmedia.example`. The domain appears in `index.html`, `sitemap.xml` and `robots.txt`.
 2. Connect the booking form to a form service or CRM. It currently runs in demo mode.
 3. Replace sample prices, stats and client examples with real ones.
 4. Build the real AI assistant: a serverless function that calls the Claude API, with the API key kept in the host's environment settings and never in the page.

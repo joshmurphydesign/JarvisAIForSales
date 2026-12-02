@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Basalt &amp; Byte</title>
+<title>Shamrock Media</title>
 <meta name="description" content="Websites, local SEO, recruiting pages and AI quote assistants for contractors, mining services, logging, trucking and trade businesses across the Inland Northwest. Based in Coeur d'Alene, Idaho.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://www.basaltandbyte.example/">
+<link rel="canonical" href="https://www.shamrockmedia.example/">
 <meta name="theme-color" content="#121417">
 <meta name="geo.region" content="US-ID">
 <meta name="geo.placename" content="Coeur d'Alene">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Basalt &amp; Byte">
-<meta property="og:title" content="Basalt &amp; Byte | Marketing for Northwest Contractors &amp; Trades">
+<meta property="og:site_name" content="Shamrock Media">
+<meta property="og:title" content="Shamrock Media | Marketing for Northwest Contractors &amp; Trades">
 <meta property="og:description" content="Websites, local SEO, recruiting and AI quote assistants for the businesses that build, dig, haul and mine the Inland Northwest.">
-<meta property="og:url" content="https://www.basaltandbyte.example/">
+<meta property="og:url" content="https://www.shamrockmedia.example/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121417'/%3E%3Cpath d='M6 24 13 8h6l7 16z' fill='%23ff7a1a'/%3E%3Cpath d='M11 24l5-11 5 11z' fill='%23121417'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121417'/%3E%3Cg fill='%233fd16b'%3E%3Ccircle cx='16' cy='9.5' r='5.2'/%3E%3Ccircle cx='10' cy='16' r='5.2'/%3E%3Ccircle cx='22' cy='16' r='5.2'/%3E%3Ccircle cx='16' cy='15' r='3.5'/%3E%3C/g%3E%3Cpath d='M16 18c0 4-1 6.5-3.5 8.5' stroke='%233fd16b' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -29,13 +29,13 @@
   --line: rgba(233, 228, 218, .12);
   --text: #ebe6dc;
   --muted: #a3aab0;
-  --hivis: #ff7a1a;
-  --hivis-ink: #1a0d02;
+  --hivis: #3fd16b;
+  --hivis-ink: #04190b;
   --caution: #f5c518;
   --concrete: #e4dfd3;
   --concrete-ink: #16191c;
   --concrete-muted: #5a5f63;
-  --ok: #5fd08a;
+  --ok: #8fe3a7;
   --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
   --body: "Barlow", "Segoe UI", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -58,7 +58,7 @@ p { margin: 0 0 1em; }
 .lead { font-size: clamp(1.1rem, 1.7vw, 1.3rem); color: var(--muted); max-width: 60ch; }
 :focus-visible { outline: 3px solid var(--caution); outline-offset: 3px; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .95rem 1.5rem; border: 2px solid var(--hivis); background: var(--hivis); color: var(--hivis-ink); font: 700 1rem/1 var(--body); text-transform: uppercase; letter-spacing: .04em; text-decoration: none; cursor: pointer; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px)); transition: transform .2s, background .2s; }
-.btn:hover { transform: translateY(-2px); background: #ff8d3a; }
+.btn:hover { transform: translateY(-2px); background: #64de88; }
 .btn.ghost { background: transparent; color: var(--text); border-color: var(--line); }
 .btn.ghost:hover { border-color: var(--text); background: transparent; }
 
@@ -122,7 +122,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .light { background: var(--concrete); color: var(--concrete-ink); }
 .light .lead { color: var(--concrete-muted); }
 .light .tag::before { background: repeating-linear-gradient(-45deg, var(--concrete-ink) 0 4px, var(--caution) 4px 8px); }
-.light .tag { color: #b84c00; }
+.light .tag { color: #17703a; }
 
 /* Before / after */
 .ba { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border: 3px solid var(--concrete-ink); overflow: hidden; background: #fff; user-select: none; }
@@ -194,7 +194,7 @@ input[type="range"] { width: 100%; accent-color: var(--hivis); }
 /* Process */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; counter-reset: s; }
 .steps li { counter-increment: s; border-top: 3px solid var(--concrete-ink); padding-top: 1.2rem; min-width: 0; }
-.steps li::before { content: "Step 0" counter(s); display: block; font: 500 .78rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #b84c00; margin-bottom: .6rem; }
+.steps li::before { content: "Step 0" counter(s); display: block; font: 500 .78rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #17703a; margin-bottom: .6rem; }
 .steps p { color: var(--concrete-muted); font-size: .98rem; }
 @media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
@@ -244,7 +244,7 @@ form.talk .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 @media (max-width: 520px) { form.talk .two { grid-template-columns: 1fr; } }
 form.talk .err { color: #a32000; font-size: .85rem; min-height: 1.2em; }
 .done { text-align: center; padding: 2rem 0; }
-.done h3 { color: #b84c00; }
+.done h3 { color: #17703a; }
 .callbox { font: 900 clamp(2rem, 6vw, 3.4rem)/1 var(--display); color: var(--hivis); user-select: all; }
 
 footer { border-top: 1px solid var(--line); padding-block: 2.5rem; color: var(--muted); font-size: .88rem; }
@@ -259,9 +259,9 @@ footer p { margin: 0; max-width: 70ch; }
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Basalt and Byte, top of page">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 28 13 5h6l10 23z" fill="#ff7a1a"/><path d="M10 28l6-13 6 13z" fill="#121417"/><rect x="3" y="27" width="26" height="2" fill="#ebe6dc"/></svg>
-      <span>Basalt <b>&amp;</b> Byte</span>
+    <a class="logo" href="#top" aria-label="Shamrock Media, top of page">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#3fd16b"><circle cx="16" cy="9" r="6.2"/><circle cx="9" cy="16.5" r="6.2"/><circle cx="23" cy="16.5" r="6.2"/><circle cx="16" cy="15.5" r="4.5"/></g><path d="M16 19c0 5-1.5 8-4.5 10.5" stroke="#3fd16b" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>
+      <span>Shamrock <b>Media</b></span>
     </a>
     <nav class="nav" aria-label="Sections">
       <a href="#services">Services</a><a href="#roi">Missed calls</a><a href="#assistant">AI assistant</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
@@ -483,7 +483,7 @@ footer p { margin: 0; max-width: 70ch; }
           <text x="140" y="22">WA</text><text x="240" y="22">ID</text><text x="320" y="22">MT</text>
           <path d="M238 160c6 10 2 22 8 34" stroke="#5f8ea0" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
           <circle class="pulse" cx="236" cy="150" r="6"/>
-          <circle class="hq" cx="236" cy="150" r="6"/><text x="246" y="146" style="fill:#ff7a1a">COEUR D'ALENE</text>
+          <circle class="hq" cx="236" cy="150" r="6"/><text x="246" y="146" style="fill:#3fd16b">COEUR D'ALENE</text>
           <circle cx="196" cy="148" r="4" fill="#ebe6dc"/><text x="140" y="140">SPOKANE</text>
           <circle cx="226" cy="146" r="3" fill="#a3aab0"/>
           <circle cx="246" cy="70" r="4" fill="#ebe6dc"/><text x="254" y="74">SANDPOINT</text>
@@ -552,7 +552,7 @@ footer p { margin: 0; max-width: 70ch; }
 
 <footer>
   <div class="wrap">
-    <p><strong style="color:var(--text)">Basalt &amp; Byte</strong> · Coeur d'Alene, Idaho · Marketing for Inland Northwest contractors and trades.</p>
+    <p><strong style="color:var(--text)">Shamrock Media</strong> · Coeur d'Alene, Idaho · Marketing for Inland Northwest contractors and trades.</p>
     <p>Concept website: the business, clients, figures and prices shown are samples for demonstration.</p>
   </div>
 </footer>
@@ -561,7 +561,7 @@ footer p { margin: 0; max-width: 70ch; }
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "ProfessionalService", "@id": "https://www.basaltandbyte.example/#agency", "name": "Basalt & Byte", "url": "https://www.basaltandbyte.example/",
+    { "@type": "ProfessionalService", "@id": "https://www.shamrockmedia.example/#agency", "name": "Shamrock Media", "url": "https://www.shamrockmedia.example/",
       "description": "Websites, local SEO, recruiting pages and AI quote assistants for contractors, mining services, logging, trucking and trade businesses in the Inland Northwest.",
       "telephone": "+1-208-555-0187",
       "address": { "@type": "PostalAddress", "addressLocality": "Coeur d'Alene", "addressRegion": "ID", "addressCountry": "US" },
